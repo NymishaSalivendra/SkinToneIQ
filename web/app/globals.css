@@ -5,7 +5,12 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: #FFF9F5;
+  --background:linear-gradient(
+180deg,
+#FFFDFB 0%,
+#FFF8F2 45%,
+#FFF3EC 100%
+);
   --foreground: #2C2623;
 
   --primary: #B76E5D;
